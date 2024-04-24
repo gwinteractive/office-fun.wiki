@@ -1,1 +1,6 @@
-Im Büro gesehen Tiere
+#Im Büro gesehen Tiere
+
+- Maus
+- Stockente (
+![IMG_3537](https://github.com/gwinteractive/office-fun/assets/25405600/1b937c2b-1fdc-4a4e-b0bc-72cb6d12ea7b)
+)
