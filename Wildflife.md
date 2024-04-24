@@ -1,4 +1,4 @@
-#Im Büro gesehen Tiere
+# Im Büro gesehen Tiere
 
 - Maus
 ![IMG_3491](https://github.com/gwinteractive/office-fun/assets/25405600/78dbb1b4-a4b2-4fd8-b1f7-8e8269ba9fb9)
