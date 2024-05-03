@@ -14,5 +14,5 @@
 ## Vögel
 | Tier | Foto | Sichtung
 |----------|----------|------|
-| Stieglitz | <img src="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/977824fb-54f1-46be-8e62-7c297d509df8"> | 03.05.2024 |
+| Stieglitz | <img src="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/8cb0f8fb-033a-448d-95b0-39ca51b52fdd"> | 03.05.2024 |
 | Stockente    | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/1b937c2b-1fdc-4a4e-b0bc-72cb6d12ea7b)">    | 24.04.2024 |
