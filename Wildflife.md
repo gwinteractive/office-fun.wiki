@@ -1,4 +1,4 @@
-# Im Büro gesehen Tiere
+# Im Büro gesichtete Tiere
 
 ## Insekten
 | Tier | Foto | Sichtung
