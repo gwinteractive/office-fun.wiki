@@ -1,6 +1,6 @@
 # Tischtennis
 
-## Gesamt
+## KW 19
 
 | TN       | 🏆 Siege | Niederlagen | Punkte*
 | -------- | -------  | -------  |-------  |
