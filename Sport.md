@@ -9,7 +9,8 @@
 | Alex     | 0    |  6 | -6 |
 
 
-\*) "Differenzierte Punkteverteilung" gem. https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
+\*) "Differenzierte Punkteverteilung", siehe<br>
+https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 ## Open Matches
 
