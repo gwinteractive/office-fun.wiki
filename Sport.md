@@ -2,11 +2,14 @@
 
 ## Gesamt
 
-| TN       | 🏆 Siege | Niederlagen |
-| -------- | -------  | -------  |
-| Alex     | 0    |  6 |
-| Julien   | 5     |  0 |
-| Marco    | 4    |  3 |
+| TN       | 🏆 Siege | Niederlagen | Punkte*
+| -------- | -------  | -------  |-------  |
+| Julien   | 5     |  0 | 10 |
+| Marco    | 4    |  3 | 5 |
+| Alex     | 0    |  6 | -6 |
+
+
+\*) "Differenzierte Punkteverteilung" gem. https://chatgpt.com/c/ce2cd4d3-04d8-4575-90c0-ca9ea3b2a6d8
 
 ## Open Matches
 
