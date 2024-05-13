@@ -1,18 +1,21 @@
 # Tischtennis
 
-## KW 19
+## Wochentourniere
 
-| TN       | 🏆 Siege | Niederlagen | Punkte*
+| TN       | KW 19 | Niederlagen | Punkte*
 | -------- | -------  | -------  |-------  |
-| Julien   | 5     |  0 | 10 |
+| Julien   | 5🏆     |  0 | 10 |
 | Marco    | 4    |  3 | 5 |
 | Alex     | 0    |  6 | -6 |
+
+## Monatsgewinner
+
 
 
 \*) "Differenzierte Punkteverteilung", siehe<br>
 https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
-## Open Matches
+## Matche Log
 
 ### 08.05.2024
 **Alex** : **Julien**🏆 – 3:11, 6:11
