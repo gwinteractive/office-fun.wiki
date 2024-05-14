@@ -2,7 +2,7 @@
 
 ## Wochenturniere
 
-**Notation**: _Siege : Niederlagen (Punkte*)_
+**Notation**: _Gewonnene Matches : Verlorene Matches (Punkte*)_
 
 | TN           | KW 20      | KW 19      | 
 | --------     | ---------- | ---------- | 
@@ -12,7 +12,7 @@
 | **Marco**    |            | 4:3 (5)    |
 
 
-\*) "Differenzierte Punkteverteilung", siehe<br>
+\*) Sieg = 2 Punkte, Niederlage = -1 Punkt, siehe<br>
 https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 ## Match Log
