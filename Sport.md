@@ -4,12 +4,12 @@
 
 **Notation**: _Gewonnene Matches : Verlorene Matches (Punkte*)_
 
-| TN           | KW 20      | KW 19      | 
-| --------     | ---------- | ---------- | 
-| **Alex**     |            | 0:6 (-6)   |
-| **Chris L.** |            |            |
-| **Julien**   |            | 5:0 (10🏆) |
-| **Marco**    |            | 4:3 (5)    |
+| TN           | Gewinne | Niederlagen | KW 20       | KW 19       | 
+| --------     | ------- | ----------- | ----------- | ----------- |
+| **Alex**     | 0       | 6           |             |  0:6 (-6)   |
+| **Chris L.** |         |             |             |             |
+| **Julien**   | 5       | 0           |             |  5:0 (10🏆) |
+| **Marco**    | 4       | 2           |             |  4:3 (5)    |
 
 
 \*) Sieg = 2 Punkte, Niederlage = -1 Punkt, siehe<br>
