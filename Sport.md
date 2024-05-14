@@ -18,9 +18,16 @@ https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 ## Match Log
 
 ### 13.05.2024
-**Chris L.** 🏆 : **Alex** – 11:5, 6:11, 11:3
+**Alex** : **Chris L.** 🏆 – 5:11, 11:6, 3:11
 
-**Chris L.** 🏆 : **Alex** – 10:12, 11:7, 11:2
+**Alex** : **Chris L.** 🏆 – 12:10, 7:11, 2:11
+
+**Alex** : **Julien** 🏆 – 11:5, 11:3
+
+**Alex** : **Chris L.** 🏆 – 4:11, 6:11
+
+**Alex** : **Chris L.** 🏆 – 11:7, 5:11, 9:11
+
 
 
 ### 08.05.2024
