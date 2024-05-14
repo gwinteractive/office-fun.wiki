@@ -1,21 +1,27 @@
 # Tischtennis
 
-## Wochentourniere
+## Wochenturniere
 
-| TN       | KW 19 | Niederlagen | Punkte*
-| -------- | -------  | -------  |-------  |
-| Julien   | 5🏆     |  0 | 10 |
-| Marco    | 4    |  3 | 5 |
-| Alex     | 0    |  6 | -6 |
+**Notation**: _Siege : Niederlagen (Punkte*)_
 
-## Monatsgewinner
-
+| TN           | KW 20      | KW 19      | 
+| --------     | ---------- | ---------- | 
+| **Alex**     |            | 0:6 (-6)   |
+| **Chris L.** |            |            |
+| **Julien**   |            | 5:0 (10🏆) |
+| **Marco**    |            | 4:3 (5)    |
 
 
 \*) "Differenzierte Punkteverteilung", siehe<br>
 https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
-## Matche Log
+## Match Log
+
+### 13.05.2024
+**Chris L.** 🏆 : **Alex** – 11:5, 6:11, 11:3
+
+**Chris L.** 🏆 : **Alex** – 10:12, 11:7, 11:2
+
 
 ### 08.05.2024
 **Alex** : **Julien**🏆 – 3:11, 6:11
