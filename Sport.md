@@ -19,7 +19,10 @@ https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 ### Unaccounted
 
-...
+#### 15.05.2024
+**Alex** : **Marco** 🏆 - 4:11, 5:11
+**Alex** : **Marco** 🏆 - 5:11, 10:12
+**Alex** : **Marco** 🏆 - 6:11, 5:11
 
 ### KW 20
 #### 15.05.2024
