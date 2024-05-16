@@ -21,6 +21,8 @@ https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 #### 16.05.2024
 
+Julien 🏆 : Marco - 11:5, 11:8
+
 Alex : Chris 🏆 - 5:11, 5:11
 
 Alex : Chris 🏆 - 1:11, 9:11
