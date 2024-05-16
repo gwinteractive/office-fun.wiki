@@ -19,45 +19,52 @@ https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 ### Unaccounted
 
-#### 15.05.2024
-**Alex** : **Marco** 🏆 - 4:11, 5:11
+#### 16.05.2024
 
-**Alex** : **Marco** 🏆 - 5:11, 10:12
+Alex : Chris 🏆 - 5:11, 5:11
 
-**Alex** : **Marco** 🏆 - 6:11, 5:11
+Alex : Chris 🏆 - 1:11, 9:11
+
+Alex : Chris 🏆 - 5:11, 6:11
+
+Alex : Marco 🏆 - 4:11, 5:11
+
+Alex : Marco 🏆 - 5:11, 10:12
+
+Alex : Marco 🏆 - 6:11, 5:11
 
 ### KW 20
 #### 15.05.2024
-**Chris L.** : **Marco** 🏆 - 2:11, 8:11
+Chris L. : Marco 🏆 - 2:11, 8:11
 
 #### 13.05.2024
-**Alex** : **Chris L.** 🏆 – 5:11, 11:6, 3:11
+Alex : Chris L. 🏆 – 5:11, 11:6, 3:11
 
-**Alex** : **Chris L.** 🏆 – 12:10, 7:11, 2:11
+Alex : Chris L. 🏆 – 12:10, 7:11, 2:11
 
-**Alex** : **Julien** 🏆 – 11:5, 11:3
+Alex : Julien 🏆 – 11:5, 11:3
 
-**Alex** : **Chris L.** 🏆 – 4:11, 6:11
+Alex : Chris L. 🏆 – 4:11, 6:11
 
-**Alex** : **Chris L.** 🏆 – 11:7, 5:11, 9:11
+Alex : Chris L. 🏆 – 11:7, 5:11, 9:11
 
 ### KW 19
 #### 08.05.2024
-**Alex** : **Julien**🏆 – 3:11, 6:11
+Alex : Julien🏆 – 3:11, 6:11
 
-**Alex** : **Marco**🏆 – 9:11, 3:11
+Alex : Marco🏆 – 9:11, 3:11
 
-**Alex** : **Marco**🏆 – 3:11, 9:11
+Alex : Marco🏆 – 3:11, 9:11
 
-**Julien**🏆 : **Marco** – 9:11, 11:7, 11:3
+Julien🏆 : Marco – 9:11, 11:7, 11:3
 
-**Alex** : **Julien**🏆 – 4:11, 3:11
+Alex : Julien🏆 – 4:11, 3:11
 
-**Alex** : **Marco**🏆 – 10:12, 3:11
+Alex : Marco🏆 – 10:12, 3:11
 
-**Julien**🏆 : **Marco** – 11:3, 11:9
+Julien🏆 : Marco – 11:3, 11:9
 
 #### 06.05.2024
-**Alex** : **Marco**🏆 – 11:9, 7:11, 11:13
+Alex : Marco🏆 – 11:9, 7:11, 11:13
 
-🏆**Julien** : **Marco** – 8:11, 12:10, 11:7
+🏆Julien : Marco – 8:11, 12:10, 11:7
