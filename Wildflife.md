@@ -15,5 +15,6 @@
 ## Vögel
 | Tier | Foto | Sichtung
 |----------|----------|------|
+| Hausrotschwanz | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/eca96536-7351-41d9-a2e5-119b56258428"> | 27.05.2024 |
 | Stieglitz | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/adf3f6d6-0f72-4db4-8610-44a6fba56491"> | 03.05.2024 |
 | Stockente    | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/1b937c2b-1fdc-4a4e-b0bc-72cb6d12ea7b">    | 24.04.2024 |
