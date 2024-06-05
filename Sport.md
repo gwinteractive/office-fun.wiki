@@ -19,6 +19,16 @@ https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 ### Unaccounted
 
+#### 05.06.2024
+
+Julien🏆 : Marco – 11:6, 11:9
+
+Julien🏆 : Marco – 12:10, 11:8
+
+#### 04.06.2024
+
+Alex : Chris L. 🏆 - 15:13 5:11 8:11
+
 ---
 
 ### KW 21
