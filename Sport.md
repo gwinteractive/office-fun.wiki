@@ -4,7 +4,7 @@
 
 **Notation**: _Gewonnene Matches : Verlorene Matches (Punkte*)_
 
-| TN           | KW 22       | KW 21       | KW 20        | KW 19       | 
+| TN           | KW 23       | KW 21       | KW 20        | KW 19       | 
 | --------     | ----------- | ----------- | ------------ | ----------- |
 | **Alex**     |             | 4:4 (4)     |  0:11 (-11)  |  0:6 (-6)   |
 | **Chris L.** |             | 3:6 (0)     |  7:2 (10) 🏆 |             |
