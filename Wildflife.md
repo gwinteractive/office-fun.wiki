@@ -3,6 +3,9 @@
 ## Insekten
 | Tier | Foto | Sichtung
 |----------|----------|------|
+| Hauswinkelspinne | 
+![IMG_5389](https://github.com/gwinteractive/office-fun/assets/25405600/56e7ec96-0bb2-47d8-aeed-75292ada3909)
+| 07.06.2024 |
 | Gemeine Stechmücke | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/deecaaa7-d51a-43dc-a1f8-c6b0e5e0ef2f"> | 27.05.2024 |
 | Schwimmkäfer | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/d599056b-2a3a-4555-8ed2-ac58861bf65b"> | 23.05.2024 |
 | Gartenkreuzspinne    | <img width="600px" src="https://github.com/gwinteractive/office-fun/assets/25405600/8ff1a89e-9212-46a1-b69b-55a792013828">    | 03.05.2024 | 
