@@ -19,6 +19,10 @@ https://chat.openai.com/share/e/06b22d59-5b9c-479b-a9f4-890e79101add
 
 ### Unaccounted
 
+...
+
+---
+
 ### KW 23
 #### 07.06.2024
 
